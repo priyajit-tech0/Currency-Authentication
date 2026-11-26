@@ -17,16 +17,18 @@ It provides an interactive interface where users can upload currency images and 
 - Compare uploaded images with genuine reference currency images.
 - Generate visual similarity scores and display analysis results.
 
-## 🛠️ Technologies Used
+## 🛠️ Technologies and Libraries Used
 
-| Technology | Purpose                              |
-| ---------- | ------------------------------------ |
-| Python     | Core programming language            |
-| OpenCV     | Image processing and computer vision |
-| NumPy      | Numerical operations                 |
-| Matplotlib | Image visualization                  |
-| Streamlit  | Interactive web application          |
-| Pillow     | Image handling                       |
+| Technology / Library | Purpose                                     |
+| -------------------- | ------------------------------------------- |
+| Python               | Core programming language                   |
+| NumPy                | Numerical operations and array manipulation |
+| OpenCV               | Image processing and computer vision        |
+| Scikit-learn         | Machine learning utilities                  |
+| SciPy                | Scientific computing                        |
+| Streamlit            | Interactive web application                 |
+| Joblib               | Saving and loading serialized objects       |
+| Pillow               | Image handling and processing               |
 
 ## ⚙️ Features
 
@@ -89,6 +91,8 @@ source venv/bin/activate
 
 ### 4. Install Dependencies
 
+Install all required libraries using:
+
 ```bash
 pip install -r requirements.txt
 ```
@@ -101,9 +105,11 @@ Download genuine Indian currency note images and place them inside:
 dataset/genuine/
 ```
 
-The application supports JPG, JPEG, and PNG reference images, including images stored in denomination subfolders when recursive dataset loading is enabled.
+The application supports JPG, JPEG, and PNG reference images. Images can also be organized into denomination subfolders if recursive dataset loading is enabled.
 
 ### 6. Run the Application
+
+Start the Streamlit application:
 
 ```bash
 streamlit run app.py
@@ -177,4 +183,4 @@ Developed as a Python-based mini project using Image Processing and Computer Vis
 
 ---
 
-⭐ **If you find this project useful, consider giving the repository a star!**
+⭐ If you find this project useful, consider giving the repository a star!
